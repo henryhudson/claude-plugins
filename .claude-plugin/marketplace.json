@@ -1,0 +1,18 @@
+{
+	"name": "henryhudson",
+	"owner": {
+		"name": "henryhudson",
+		"url": "https://github.com/henryhudson"
+	},
+	"description": "Henry Hudson's Claude Code plugin marketplace",
+	"plugins": [
+		{
+			"name": "swift-skills",
+			"source": {
+				"source": "url",
+				"url": "https://github.com/henryhudson/swift-claude-skills.git"
+			},
+			"description": "Swift and SwiftUI skills - idiomatic patterns, functional programming, Codable, Strings, Numbers, and SwiftUI best practices"
+		}
+	]
+}
